@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day return policy for all unused items in original packaging. Simply contact support with your order ID to initiate a return.",
+    "tags": ["return", "refund", "policy"]
+  },
+  {
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 5-7 business days. Express shipping (2-3 days) is available at checkout for an additional fee.",
+    "tags": ["shipping", "delivery", "tracking"]
+  },
+  {
+    "question": "How do I track my order?",
+    "answer": "You can track your order using the tracking number sent to your email. Visit our website and enter your order ID in the 'Track Order' section.",
+    "tags": ["track", "order", "status", "delivery"]
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept JazzCash, EasyPaisa, bank transfers, and major credit/debit cards (Visa, Mastercard).",
+    "tags": ["payment", "jazzcash", "easypaisa", "billing"]
+  },
+  {
+    "question": "How do I cancel my order?",
+    "answer": "Orders can be cancelled within 2 hours of placement. After that, please wait to receive the item and initiate a return.",
+    "tags": ["cancel", "order", "refund"]
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Yes, cash on delivery (COD) is available for orders within major cities. A small COD fee may apply.",
+    "tags": ["cod", "cash", "delivery", "payment"]
+  }
+]

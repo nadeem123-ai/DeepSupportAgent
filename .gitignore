@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# ChromaDB vector store
+data/chroma_db/
+
+# Auto-generated data files
+data/traces.db
+data/tickets.jsonl
+data/escalations.jsonl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
